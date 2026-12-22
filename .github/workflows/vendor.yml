@@ -1,0 +1,35 @@
+name: Incluir librerías locales
+
+# Descarga las librerías del navegador (PDF, DOCX, OCR y fuentes) a vendor/
+# y las guarda en el repositorio. Así la app también funciona sin conexión
+# y sin depender de un CDN. Si falla, la app usa el CDN automáticamente.
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  vendor:
+    if: ${{ !contains(github.event.head_commit.message, '[skip vendor]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Descargar librerías
+        run: bash scripts/descargar-librerias.sh
+      - name: Guardar cambios si faltan archivos
+        run: |
+          if [ -n "$(git status --porcelain vendor)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add vendor
+            git commit -m "chore: incluir librerías locales en vendor/ [skip vendor]"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          else
+            echo "vendor/ ya está completo."
+          fi
