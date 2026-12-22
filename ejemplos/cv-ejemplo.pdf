@@ -1,0 +1,70 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 1458 >>
+stream
+BT
+/F1 10 Tf
+50 800 Td
+14 TL
+(Sofía Martín Ruiz) Tj
+T* (Desarrolladora web junior) Tj
+T* (Madrid · sofia.ejemplo@correo.es · +34 600 123 456) Tj
+T* (github.com/sofia-ejemplo · linkedin.com/in/sofia-ejemplo) Tj
+T* () Tj
+T* (SOBRE MÍ) Tj
+T* (Soy una persona proactiva y con muchas ganas de aprender. Me gusta la tecnología y trabajar) Tj
+T* (en equipo. Busco mi primera oportunidad para seguir creciendo.) Tj
+T* () Tj
+T* (FORMACIÓN) Tj
+T* (Grado Superior en Desarrollo de Aplicaciones Web \(DAW\) · IES Ejemplo, Madrid · 2024 - 2026) Tj
+T* (Curso de React y JavaScript moderno · Plataforma online · 2025) Tj
+T* () Tj
+T* (PROYECTOS) Tj
+T* (Gestor de tareas \(React, JavaScript, CSS\)) Tj
+T* (- Aplicación web para organizar tareas por prioridades, con filtros, búsqueda y guardado en) Tj
+T* (el navegador.) Tj
+T* (- Diseñé la interfaz con componentes reutilizables y publiqué la demo en GitHub Pages.) Tj
+T* (API de recetas \(Node.js, Express, SQLite\)) Tj
+T* (- Creé una API REST con operaciones para listar, crear y borrar recetas y la probé con) Tj
+T* (Postman.) Tj
+T* (- Documenté los endpoints en el README y subí el código a GitHub.) Tj
+T* () Tj
+T* (HABILIDADES) Tj
+T* (HTML, CSS, JavaScript, React, Node.js, Express, SQL, Git, GitHub, Postman, Figma) Tj
+T* () Tj
+T* (IDIOMAS) Tj
+T* (Inglés B1 · Español nativo) Tj
+T* () Tj
+T* (OTROS DATOS) Tj
+T* (Carnet de conducir B. Disponibilidad inmediata.) Tj
+T* () Tj
+T* (Referencias disponibles a petición.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000344 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1854
+%%EOF

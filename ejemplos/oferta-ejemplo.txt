@@ -1,0 +1,23 @@
+Desarrollador/a Full Stack Junior - Madrid (Híbrido)
+Empresa: Tech Ejemplo Solutions
+
+Buscamos un/a desarrollador/a junior para unirse a nuestro equipo de producto. Te formarás con un mentor y participarás en el desarrollo de aplicaciones web para clientes.
+
+Requisitos:
+- Formación en DAM, DAW, Ingeniería Informática o similar.
+- Conocimientos de JavaScript y React.
+- Conocimientos de Node.js y bases de datos SQL.
+- Manejo de Git y GitHub.
+- Inglés B1.
+
+Deseable:
+- Conocimientos de TypeScript, Docker y testing con Jest.
+- Haber trabajado con metodologías ágiles (Scrum).
+
+Ofrecemos:
+- Contrato indefinido tras periodo de prueba.
+- Jornada completa, modalidad híbrida (3 días oficina).
+- Plan de formación y seguimiento con mentor.
+- Salario según valía.
+
+Interesados/as enviar CV a empleo@techejemplo.example

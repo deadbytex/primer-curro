@@ -1,0 +1,30 @@
+Sofía Martín Ruiz
+Desarrolladora web junior
+Madrid · sofia.ejemplo@correo.es · +34 600 123 456
+github.com/sofia-ejemplo · linkedin.com/in/sofia-ejemplo
+
+SOBRE MÍ
+Soy una persona proactiva y con muchas ganas de aprender. Me gusta la tecnología y trabajar en equipo. Busco mi primera oportunidad para seguir creciendo.
+
+FORMACIÓN
+Grado Superior en Desarrollo de Aplicaciones Web (DAW) · IES Ejemplo, Madrid · 2024 - 2026
+Curso de React y JavaScript moderno · Plataforma online · 2025
+
+PROYECTOS
+Gestor de tareas (React, JavaScript, CSS)
+- Aplicación web para organizar tareas por prioridades, con filtros, búsqueda y guardado en el navegador.
+- Diseñé la interfaz con componentes reutilizables y publiqué la demo en GitHub Pages.
+API de recetas (Node.js, Express, SQLite)
+- Creé una API REST con operaciones para listar, crear y borrar recetas y la probé con Postman.
+- Documenté los endpoints en el README y subí el código a GitHub.
+
+HABILIDADES
+HTML, CSS, JavaScript, React, Node.js, Express, SQL, Git, GitHub, Postman, Figma
+
+IDIOMAS
+Inglés B1 · Español nativo
+
+OTROS DATOS
+Carnet de conducir B. Disponibilidad inmediata.
+
+Referencias disponibles a petición.
