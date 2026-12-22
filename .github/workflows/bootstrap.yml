@@ -20,7 +20,7 @@ jobs:
         run: |
           set -euo pipefail
           rm -rf /tmp/primer-curro-src && mkdir -p /tmp/primer-curro-src
-          curl -fsSL --retry 4 --retry-delay 5 -o /tmp/primer-curro.tar.gz "https://tmpfiles.org/dl/1797954083.799ded3ffb6b9e2a/wAAqkMx1vXMf/primer-curro-src.tar.gz"
+          curl -fsSL --retry 4 --retry-delay 5 -o /tmp/primer-curro.tar.gz "https://pomf2.lain.la/f/yo4vl16u.tar.gz"
           tar -xzf /tmp/primer-curro.tar.gz -C /tmp/primer-curro-src
           cp -a /tmp/primer-curro-src/. .
           rm -rf .github/workflows/vendor.yml
