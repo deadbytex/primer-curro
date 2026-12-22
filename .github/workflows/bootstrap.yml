@@ -1,7 +1,7 @@
 name: Importar PrimerCurro
 
 # Flujo temporal de puesta en marcha: descarga el código fuente y las librerías
-# locales, guarda todo en main y se borra a sí mismo.
+# locales y guarda todo en main. No toca .github (los workflows se añaden aparte).
 on:
   push:
     branches: [main]
@@ -19,16 +19,22 @@ jobs:
       - name: Descargar código fuente y librerías
         run: |
           set -euo pipefail
+          rm -rf /tmp/primer-curro-src && mkdir -p /tmp/primer-curro-src
           curl -fsSL --retry 4 --retry-delay 5 -o /tmp/primer-curro.tar.gz "https://tmpfiles.org/dl/1797954083.799ded3ffb6b9e2a/wAAqkMx1vXMf/primer-curro-src.tar.gz"
-          tar -xzf /tmp/primer-curro.tar.gz -C .
-          rm -f .github/workflows/bootstrap.yml
+          tar -xzf /tmp/primer-curro.tar.gz -C /tmp/primer-curro-src
+          cp -a /tmp/primer-curro-src/. .
+          rm -rf .github/workflows/vendor.yml
           bash scripts/descargar-librerias.sh
+          ls -la
+          ls -la vendor
       - name: Guardar en el repositorio
         run: |
           set -euo pipefail
           git config user.name "PrimerCurro"
           git config user.email "actions@users.noreply.github.com"
           git add -A
+          git status --short | head -40
+          if git diff --cached --quiet; then echo "Sin cambios que guardar"; exit 0; fi
           git commit -m "feat: PrimerCurro 1.0 (web, chat, CV, ofertas, itinerario y librerías locales)"
           git pull --rebase origin main || true
           git push origin HEAD:main
